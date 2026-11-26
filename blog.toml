@@ -1,0 +1,10 @@
+title = "Not - Default Blog"
+description = "Auto-generated blog by bd"
+author = "User"
+language = "en"
+favicon = ""
+footer = []
+
+[build]
+output = "build"
+include_drafts = false
